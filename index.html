@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priya Sharma | Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- Internal CSS -->
+    <style>
+        /* Global Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+
+        /* Color Variables */
+        :root {
+            --primary: #0077b6;
+            --secondary: #00b4d8;
+            --text-dark: #222;
+            --text-light: #fff;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 1.2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--secondary);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: var(--text-light);
+            text-align: center;
+            padding: 5rem 1rem;
+        }
+
+        .hero-text h2 {
+            font-size: 2.5rem;
+        }
+
+        .hero-text span {
+            color: #ffe066;
+        }
+
+        /* About, Services, Portfolio, Contact, Testimonials */
+        .about, .services, .portfolio, .contact, .testimonials {
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        /* Services */
+        .service-container {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .service-box {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 1.5rem;
+            width: 300px;
+            transition: transform 0.3s;
+        }
+
+        .service-box:hover {
+            transform: scale(1.05);
+        }
+
+        /* Portfolio */
+        .grid-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .grid-item {
+            background-color: var(--secondary);
+            color: white;
+            padding: 3rem 1rem;
+            border-radius: 8px;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: #e0f7fa;
+        }
+
+        .testimonial-box {
+            background: white;
+            margin: 1rem auto;
+            padding: 1rem;
+            max-width: 500px;
+            border-left: 5px solid var(--primary);
+        }
+
+        /* Contact Form */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        input, textarea {
+            padding: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            width: 100%;
+        }
+
+        input:focus, textarea:focus {
+            border-color: var(--secondary);
+            outline: none;
+        }
+
+        button {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.8rem;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: var(--secondary);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+            }
+
+            .service-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .hero-text h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Priya<span>Sharma</span></h1>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h2>Hello, I'm <span>Priya Sharma</span></h2>
+            <p>Freelance Web Designer & Front-End Developer</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>I am a passionate web designer specializing in creating responsive, user-friendly websites that help businesses grow online. I focus on modern aesthetics, intuitive layouts, and performance.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2>My Services</h2>
+        <div class="service-container">
+            <div class="service-box">
+                <h3>Web Design</h3>
+                <p>Beautiful and functional designs tailored to your brand and audience.</p>
+            </div>
+            <div class="service-box">
+                <h3>UI/UX Design</h3>
+                <p>Interactive user experiences with attention to detail and usability.</p>
+            </div>
+            <div class="service-box">
+                <h3>Responsive Development</h3>
+                <p>Ensuring your website looks great on all devices and screen sizes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <h2>My Work</h2>
+        <div class="grid-gallery">
+            <div class="grid-item">Project 1</div>
+            <div class="grid-item">Project 2</div>
+            <div class="grid-item">Project 3</div>
+            <div class="grid-item">Project 4</div>
+            <div class="grid-item">Project 5</div>
+            <div class="grid-item">Project 6</div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <h2>Testimonials</h2>
+        <div class="testimonial-box">
+            <p>"Priya transformed our website beautifully. She’s creative, quick, and professional!"</p>
+            <h4>- Client A</h4>
+        </div>
+        <div class="testimonial-box">
+            <p>"A pleasure to work with. Excellent communication and design sense!"</p>
+            <h4>- Client B</h4>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Your email">
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Your message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Priya Sharma | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
